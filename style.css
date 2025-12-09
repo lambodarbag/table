@@ -1,0 +1,82 @@
+:root{
+    --bg:#f7fbfc;
+    --card:#ffffff;
+    --accent:#2563eb;
+    --muted:#6b7280;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: liniear-gradient(180deg, var(--bg), #eef7ff 60%);
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 32px;
+
+}
+
+.card {
+    width: min(920px, 90%);
+    background: var(--card);
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(31,41,55,0.08);
+    padding:20px;
+}
+
+h1 {
+    margin: 0 0 12px 0;
+    font-size: 20px;
+    font-weight: 600;
+    /* under line text */
+    font-style: italic;
+    color: #111827;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+thead th {
+    text-align: left;
+    padding: 12px 14px;
+    background: linear-gradient(90deg, rgba(37,99,235,0.08), rgba(37,99,235,0.03));
+    color: #0f172a;
+    font-weight:600;
+    border-bottom: 2px solid rgba(15,23,42,0.06);
+}
+
+tbody td{
+    padding: 12px 14px;
+    border-bottom: 1px solid rgba(15,23,42,0.06);
+    color: #374151;
+  }
+
+  tbody tr:nth-child(even) {
+    background: rgba(243,244,246,0.5);
+  }
+
+    tbody tr:hover {
+        background: rgba(37,99,235,0.1);
+    }
+
+    .muted {    
+        color: var(--muted);
+    }
+    .accent {
+        color: var(--accent);
+        font-weight: 600;
+    }
